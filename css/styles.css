@@ -545,8 +545,11 @@ h1 {
   margin-top: 1em;
 }
 
-.band .btn {
+.band-actions {
   margin-top: 2rem;
+}
+
+.band .btn {
   background: transparent;
   border-color: rgb(255 255 255 / 0.35);
   color: var(--forest-ink);
