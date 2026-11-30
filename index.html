@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Matthew Getzin, Ph.D. · Imaging scientist &amp; amateur mycologist</title>
-  <meta name="description" content="Matthew Getzin is a biomedical engineer and X-ray imaging scientist working on computed tomography, and an amateur mycologist and fungi photographer.">
+  <title>Matthew Getzin, Ph.D. · Imaging scientist &amp; AI engineer</title>
+  <meta name="description" content="Matthew Getzin is a Ph.D. biomedical engineer who builds imaging algorithms and AI systems: photon-counting CT at GE HealthCare, production LLM applications, and myco.ai.">
   <link rel="canonical" href="https://mushroom-matthew.com/">
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#f6f3ec" media="(prefers-color-scheme: light)">
@@ -12,7 +12,7 @@
 
   <meta property="og:type" content="profile">
   <meta property="og:title" content="Matthew Getzin, Ph.D.">
-  <meta property="og:description" content="Imaging scientist, amateur mycologist, and photographer.">
+  <meta property="og:description" content="Imaging scientist, AI engineer, and amateur mycologist.">
   <meta property="og:url" content="https://mushroom-matthew.com/">
   <meta property="og:image" content="https://mushroom-matthew.com/images/portrait.jpg">
   <meta name="twitter:card" content="summary">
@@ -33,6 +33,7 @@
     "honorificSuffix": "Ph.D.",
     "url": "https://mushroom-matthew.com/",
     "image": "https://mushroom-matthew.com/images/portrait.jpg",
+    "knowsAbout": ["Photon-counting CT", "Medical imaging", "Bayesian inference", "Signal processing", "Machine learning", "LLM applications", "Mycology"],
     "alumniOf": [
       { "@type": "CollegeOrUniversity", "name": "Rensselaer Polytechnic Institute" },
       { "@type": "CollegeOrUniversity", "name": "Vanderbilt University" }
@@ -73,18 +74,19 @@
     <section class="hero" id="top">
       <div class="wrap hero-inner">
         <div class="hero-text">
-          <p class="eyebrow">Imaging scientist · Amateur mycologist · Photographer</p>
+          <p class="eyebrow">Imaging scientist · AI engineer · Amateur mycologist</p>
           <h1>Matthew Getzin<span class="suffix">, Ph.D.</span></h1>
           <p class="lede">
-            I’m a biomedical engineer who works on X-ray computed tomography: the physics,
-            the simulations, and the software that turns photon counts into images.
-            When I’m not doing that, I’m usually in the woods with a camera, looking for mushrooms.
+            I build algorithms and software for noisy, real-world measurement problems, from
+            photon-counting CT detectors at GE HealthCare to production AI systems. These days
+            I’m building <strong>myco.ai</strong>, where the day job finally meets my favourite
+            hobby: finding mushrooms.
           </p>
           <div class="actions">
             <a class="btn btn-primary" href="#contact">Get in touch</a>
-            <a class="btn" href="docs/matthew-getzin-19q3-cv.pdf">
-              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19.5h14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-              Download CV
+            <a class="btn" href="https://www.linkedin.com/in/matthew-getzin/">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5.4 3.75a2.15 2.15 0 1 1-4.3 0 2.15 2.15 0 0 1 4.3 0zM1.3 8h3.9v12.6H1.3V8zm6.4 0h3.75v1.72h.05c.52-.99 1.8-2.03 3.71-2.03 3.96 0 4.7 2.61 4.7 6v6.91h-3.9v-6.13c0-1.46-.03-3.34-2.04-3.34-2.04 0-2.35 1.59-2.35 3.24v6.23H7.7V8z"/></svg>
+              LinkedIn
             </a>
           </div>
         </div>
@@ -106,29 +108,35 @@
         <div class="prose">
           <h2>About</h2>
           <p>
-            I finished my Ph.D. in Biomedical Engineering at Rensselaer Polytechnic Institute in 2019,
-            advised by Dr. Ge Wang, and joined GE HealthCare as a CT Systems Scientist that spring.
+            I’m a biomedical engineer with more than ten years of work on imaging technology,
+            computational algorithms and, more recently, production AI. I like problems where the
+            signal is messy and the stakes are real, and I like turning research into things that ship.
           </p>
           <p>
-            My thesis focused on photon-counting X-ray detectors: correcting their non-uniformities,
-            simulating full imaging systems, and building analysis tools for spectral CT of
-            nanoparticle contrast agents. I also spent several years in the (nearly non-existent) field
-            of radiation electrophysiology, looking for the protein mechanism behind cells’
-            responses to high-energy photons such as X-rays.
+            At GE HealthCare I worked on photon-counting CT, first as a CT Systems Scientist and then
+            as Lead Scientist and Global Image Quality Integrator. I developed two core image-quality
+            algorithms for the <strong>Photonova Spectra</strong> platform, which went on to receive
+            FDA and CE clearances. After GE I joined Learned Hand AI to build document-retrieval and
+            LLM-evaluation pipelines for legal work, and since late 2025 I’ve been building myco.ai.
           </p>
           <p>
-            Outside of work I’m an avid, if amateur, forager, mycologist and fungi photographer.
+            I did my Ph.D. at Rensselaer Polytechnic Institute with Dr. Ge Wang, on photon-counting
+            spectral CT, with a few years spent in the (nearly non-existent) field of radiation
+            electrophysiology along the way.
           </p>
         </div>
         <aside class="focus" aria-labelledby="focus-heading">
           <h3 id="focus-heading" class="subhead">Focus areas</h3>
           <ul>
             <li>Photon-counting &amp; spectral CT</li>
-            <li>Imaging-system simulation</li>
-            <li>Image reconstruction &amp; analysis</li>
-            <li>Machine learning for imaging</li>
-            <li>X-ray physics (MCNP, MATLAB, Python)</li>
+            <li>Image quality &amp; artifact correction</li>
+            <li>Bayesian inference &amp; signal processing</li>
+            <li>LLM applications &amp; evaluation</li>
+            <li>Geospatial data pipelines</li>
           </ul>
+          <p class="tools">
+            Python · PyTorch · NumPy/SciPy · FastAPI · PostgreSQL/PostGIS · Temporal · Docker · AWS · MATLAB · C++
+          </p>
         </aside>
       </div>
     </section>
@@ -140,22 +148,63 @@
 
         <ol class="timeline">
           <li>
-            <p class="when">2019 – present</p>
+            <p class="when">Oct 2025 – present</p>
             <div class="what">
-              <h3>CT Systems Scientist</h3>
-              <p class="org">GE HealthCare · Waukesha, Wisconsin</p>
+              <h3>Founder &amp; Principal Engineer</h3>
+              <p class="org">myco.ai · Independent</p>
+              <ul>
+                <li>Built and deployed a geospatial intelligence platform that combines citizen-science observations, weather and environmental data into place-specific fungal suitability scores.</li>
+                <li>Python services and APIs on FastAPI and PostgreSQL/PostGIS, with ingestion, validation and scoring across heterogeneous geospatial datasets, all in Docker.</li>
+                <li>Durable Temporal workflows with retries, checkpoints, run provenance and recomputation only when inputs change; a failed run keeps the last good result.</li>
+                <li>A reproducible species image-classification benchmark (100 images, 25 species) with pinned models, preprocessing and file hashes for fair comparisons.</li>
+              </ul>
             </div>
           </li>
           <li>
-            <p class="when">2012 – 2019</p>
+            <p class="when">Aug 2024 – Sep 2025</p>
             <div class="what">
-              <h3>Graduate Research Scientist</h3>
-              <p class="org">Rensselaer Polytechnic Institute · Biomedical Imaging Center</p>
+              <h3>AI Engineer</h3>
+              <p class="org">Learned Hand AI · Remote</p>
               <ul>
-                <li>Developed computer-vision and statistical methods (including Fisher’s linear discriminant analysis and machine learning) to identify lanthanide-based nanoparticles in photon-counting spectral micro-CT, using both experiments and simulation.</li>
-                <li>Built an electrophysiology rig coupled to a pulsed X-ray source (1–120 keV) to measure single-cell responses to radiation, with custom shielding and motor control.</li>
-                <li>Calibrated multi-chip detector geometry for a spectral micro-CT system and modelled X-ray interactions with MCNP and MATLAB.</li>
-                <li>Used OCR, word ranking and graph theory to read, organize and group a research PDF library for systematic literature review.</li>
+                <li>Built legal-AI workflows connecting document ingestion, retrieval, reasoning, generation and automated verification in production Python systems.</li>
+                <li>Developed page-aware PDF/OCR processing that preserves source metadata, improving retrieval and citation specificity.</li>
+                <li>Built LLM-as-a-judge evaluation for citation accuracy and semantic alignment, with regeneration for outputs that fail validation and Langfuse tracing across multi-stage pipelines.</li>
+              </ul>
+            </div>
+          </li>
+          <li>
+            <p class="when">Apr 2022 – Aug 2024</p>
+            <div class="what">
+              <h3>Lead Scientist &amp; Global Image Quality Integrator</h3>
+              <p class="org">GE HealthCare · Remote</p>
+              <ul>
+                <li>Developed two core image-quality algorithms for the Photonova Spectra photon-counting CT platform, which went on to receive FDA and CE clearances.</li>
+                <li>Designed Bayesian inference and anomaly-detection methods that use neighbouring detector measurements to flag unstable signals and suppress ring and streak artifacts.</li>
+                <li>Reframed intermittent detector behaviour as a probabilistic state-estimation problem and turned the model into validated prototypes for downstream implementation.</li>
+                <li>Coordinated detector engineering, imaging physics, algorithm and product teams to balance image quality against FPGA processing constraints.</li>
+              </ul>
+            </div>
+          </li>
+          <li>
+            <p class="when">Apr 2019 – Apr 2022</p>
+            <div class="what">
+              <h3>CT Systems Scientist &amp; Scrum Master</h3>
+              <p class="org">GE HealthCare · Waukesha, Wisconsin</p>
+              <ul>
+                <li>Developed detector-calibration metrics, signal-quality analysis and anomaly detection for photon-counting CT detectors.</li>
+                <li>Used detector-physics and CT simulations to assess imaging-chain behaviour and computational corrections under hardware and processing constraints.</li>
+              </ul>
+            </div>
+          </li>
+          <li>
+            <p class="when">2013 – 2019</p>
+            <div class="what">
+              <h3>Graduate Researcher</h3>
+              <p class="org">Rensselaer Polytechnic Institute · Troy, New York</p>
+              <ul>
+                <li>Built spectral-CT classification pipelines with convolutional neural networks, Fisher discriminant analysis and clustering to separate K-edge nanoparticles with photon-counting detectors.</li>
+                <li>Modelled X-ray interactions with MCNP and combined simulation with experiments on detector response, spectral performance and nanomaterial contrast.</li>
+                <li>Built an electrophysiology rig coupled to a pulsed X-ray source to measure single-cell responses to radiation.</li>
               </ul>
             </div>
           </li>
@@ -165,8 +214,7 @@
               <h3>Analytic Consultant</h3>
               <p class="org">Albert Einstein College of Medicine · Bronx, New York</p>
               <ul>
-                <li>Built segmentation and analysis tools for a clinical brain-imaging lab.</li>
-                <li>Wrote a bash pipeline for NODDI diffusion-MRI analysis in a HIPAA-regulated environment.</li>
+                <li>Developed and validated segmentation and analysis tools for clinical brain-imaging data in a HIPAA-regulated environment, including NODDI diffusion-MRI analysis wrappers.</li>
               </ul>
             </div>
           </li>
@@ -178,7 +226,7 @@
             <p class="when">2012 – 2019</p>
             <h4>Rensselaer Polytechnic Institute</h4>
             <p>Ph.D. (2019) and M.S. (2015), Biomedical Engineering</p>
-            <p class="muted">Advisor: Ge Wang. Image processing, radiation physics &amp; electrophysiology, machine learning.</p>
+            <p class="muted">Advisor: Ge Wang. Photon-counting spectral CT, radiation physics &amp; electrophysiology, machine learning.</p>
           </div>
           <div class="card">
             <p class="when">2008 – 2012</p>
@@ -212,8 +260,16 @@
           </a>
         </article>
 
-        <h3 class="subhead">Selected publications</h3>
+        <h3 class="subhead">Selected publications &amp; patents</h3>
         <ol class="pubs">
+          <li>
+            <span class="year">2021</span>
+            <div>
+              <p class="pub-title">Methods and systems for improved spectral fidelity for material decomposition</p>
+              <p class="pub-meta"><strong>Getzin M</strong>, et al. US patent application, publication no. 2021/0212656.</p>
+              <p class="pub-links"><a href="https://patents.google.com/patent/US20210212656A1">Google Patents</a></p>
+            </div>
+          </li>
           <li>
             <span class="year">2019</span>
             <div>
@@ -274,7 +330,12 @@
             as the day job, really: patient looking, careful identification, and a lot of
             pictures of things most people walk past.
           </p>
-          <p>Most of those photos end up on Instagram.</p>
+          <p>
+            It’s also where myco.ai came from. Put together where a species has been seen, what the
+            weather has been doing and what the land looks like, and you can start to score how
+            suitable a place is for it.
+          </p>
+          <p>Most of my photos end up on Instagram.</p>
           <a class="btn" href="https://www.instagram.com/mushroom_matthew/">
             <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></g><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor"/></svg>
             @mushroom_matthew
@@ -287,7 +348,7 @@
     <section class="section contact" id="contact">
       <div class="wrap">
         <h2>Get in touch</h2>
-        <p class="muted">Email is the best way to reach me, whether it’s about imaging, research, or fungi.</p>
+        <p class="muted">Email is the best way to reach me, whether it’s about imaging, AI, or fungi.</p>
         <a class="email" href="mailto:mushroom.matthew.phd@gmail.com">mushroom.matthew.phd@gmail.com</a>
         <ul class="social">
           <li>
