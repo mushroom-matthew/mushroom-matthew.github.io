@@ -7,13 +7,15 @@ It is plain HTML and CSS: no framework, no build step, no dependencies to update
 
 ## Editing
 
-| What                        | Where                                                         |
-| --------------------------- | ------------------------------------------------------------- |
-| All page content            | `index.html`, one commented block per section                  |
-| Colours, fonts, layout      | `css/styles.css`; colours are the variables at the top        |
-| CV and thesis PDFs          | `docs/` (update the CV link in `index.html` if you rename it) |
-| Photos                      | `images/`                                                     |
-| Not-found page              | `404.html`                                                    |
+| What                        | Where                                                              |
+| --------------------------- | ------------------------------------------------------------------ |
+| All page content            | `index.html`, one commented block per section                       |
+| The "Now" list              | `index.html`, Now section; bump the "Updated" date when you edit it |
+| Fungi photo gallery         | put photos in `images/fungi/`, then un-comment the gallery block in the Fungi section and copy one `<figure>` per photo |
+| myco.ai link                | un-comment the "Visit myco.ai" button in the Projects section       |
+| Colours, fonts, layout      | `css/styles.css`; colours are the variables at the top             |
+| Thesis PDF                  | `docs/`                                                            |
+| Not-found page              | `404.html`                                                         |
 
 The dark theme follows the visitor's system setting; its colours are in the
 `prefers-color-scheme: dark` block near the top of the stylesheet.
