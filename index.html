@@ -1,309 +1,369 @@
-<!DOCTYPE html>
-<html class="no-js" lang="en">
-
+<!doctype html>
+<html lang="en">
 <head>
-    <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Mushroom Matthew</title>
-	<link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
-	<link rel="icon" href="favicon.ico" type="image/x-icon">
-    <link href="https://fonts.googleapis.com/css?family=Lato:300,400,700,900" rel="stylesheet">
-    <link rel="stylesheet" href="libs/font-awesome/css/font-awesome.min.css">
-    <link href="css/bootstrap.min.css" rel="stylesheet">
-    <link href="css/styles.css" rel="stylesheet">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Matthew Getzin · Scientist, engineer &amp; mushroom hunter</title>
+  <meta name="description" content="Matthew Getzin, Ph.D.: a scientist and engineer who builds tools for messy data, from photon-counting CT to myco.ai, and an amateur mycologist and fungi photographer.">
+  <link rel="canonical" href="https://mushroom-matthew.com/">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f6f3ec" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#121815" media="(prefers-color-scheme: dark)">
+
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Matthew Getzin">
+  <meta property="og:description" content="Scientist, engineer, and mushroom hunter.">
+  <meta property="og:url" content="https://mushroom-matthew.com/">
+  <meta property="og:image" content="https://mushroom-matthew.com/images/portrait.jpg">
+  <meta name="twitter:card" content="summary">
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon.ico" sizes="32x32">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+
+  <link rel="preload" href="fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/plex-sans-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/styles.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Matthew Getzin",
+    "honorificSuffix": "Ph.D.",
+    "url": "https://mushroom-matthew.com/",
+    "image": "https://mushroom-matthew.com/images/portrait.jpg",
+    "knowsAbout": ["Photon-counting CT", "Medical imaging", "Bayesian inference", "Machine learning", "LLM applications", "Geospatial data", "Mycology"],
+    "alumniOf": [
+      { "@type": "CollegeOrUniversity", "name": "Rensselaer Polytechnic Institute" },
+      { "@type": "CollegeOrUniversity", "name": "Vanderbilt University" }
+    ],
+    "sameAs": [
+      "https://github.com/mushroom-matthew",
+      "https://www.linkedin.com/in/matthew-getzin/",
+      "https://www.instagram.com/mushroom_matthew/"
+    ]
+  }
+  </script>
 </head>
 
 <body>
-    <script>
-      (function(w, d){
-       var id='embedly-platform', n = 'script';
-       if (!d.getElementById(id)){
-         w.embedly = w.embedly || function() {(w.embedly.q = w.embedly.q || []).push(arguments);};
-         var e = d.createElement(n); e.id = id; e.async=1;
-         e.src = ('https:' === document.location.protocol ? 'https' : 'http') + '://cdn.embedly.com/widgets/platform.js';
-         var s = d.getElementsByTagName(n)[0];
-         s.parentNode.insertBefore(e, s);
-       }
-      })(window, document);
-    </script>
-    <div id="mobile-menu-open" class="shadow-large">
-        <i class="fa fa-bars" aria-hidden="true"></i>
-    </div>
-    <!-- End #mobile-menu-toggle -->
-    <header>
-      
+  <a class="skip" href="#main">Skip to content</a>
 
-        <div id="mobile-menu-close">
-            <span>Close</span> <i class="fa fa-times" aria-hidden="true"></i>
-        </div>
-        <ul id="menu" class="shadow">
-            <li>
-                <a href="#about" class="no-scroll">About</a>
-            </li>
-            <li>
-                <a href="#experience" class="no-scroll">Experience</a>
-            </li>
-            <li>
-                <a href="#education" class="no-scroll">Education</a>
-            </li>
-            <li>
-                <a href="#projects" class="no-scroll">Projects</a>
-            </li>
-            <!-- <li> -->
-            <!--     <a href="#news" class="no-scroll">News</a> -->
-            <!-- </li> -->
-            <!-- <li> -->
-            <!--     <a href="#publications" class="no-scroll">Publications</a> -->
-            <!-- </li> -->
-            <li>
-                <a href="#skills" class="no-scroll">Skills</a>
-            </li>
-            <li>
-                <a href="#contact" class="no-scroll">Contact</a>
-            </li>
-        </ul>
-    </header>
-    <!-- End header -->
-
-    <div id="lead">
-        <div id="lead-content">
-	  <h1>Matthew Getzin, Ph.D</h1>
-	  <br>
-	  <br>
-          <h2>Biomedical + Imaging Scientist</h2>
-	  <h2>Amateur Mycologist</h2>
-	  <h2>"Photographer"</h2>
-
-        </div>
-        <!-- End #lead-content -->
-
-        <div id="lead-overlay"></div>
-
-        <div id="lead-down">
-            <span>
-                <i class="fa fa-chevron-down" aria-hidden="true"></i>
-            </span>
-        </div>
-        <!-- End #lead-down -->
-    </div>
-    <!-- End #lead -->
-
-    <div id="about">
-        <h2 class="heading">About Me</h2>
-        <div class="container">
-            <div class="row">
-                <div class="col-md-3">
-                </div>
-                <div class="col-md-6">
-                    <img src="images/mwg_photo.jpg", width="100%", height="auto"/>
-		    <br>
-		    <br>
-                    <p>
-			I am a passionate engineer and scientist who is developing machine learning and data analytic tools for use in a variety of fields including mycology, activism, and scientific research. In March of 2019, I finished my Ph.D in Biomedical Engineering at Rensselaer Polytechnic Institute advised by Dr. Ge Wang.
-			<br>
-			<br>
-			My thesis focused on software tools for use with state-of-the-art, photon-counting X-ray detectors for nondestructive imaging of biologics. Several years of my research career were devoted to the (nearly non-existent) field of radiation electrophysiology in search of a protein mechanism responsible for the sensation of (and/or measured ionic responses to) photons with high energy (e.g. X-ray).
-			<br>
-			<br>
-			Outside of the lab, I am an avid (albeit amateur) forager, mycologist and fungi photographer. 
-                    </p>
-		    <br>
-		    <br>
-		    <a href="docs/matthew-getzin-19q3-cv.pdf" class="btn-rounded-blue">Download CV</a>
-		    <br>
-		    <br>
-		    <a href="https://www.instagram.com/mushroom_matthew"<i class="fa fa-instagram fa-5x" aria-hidden="true"></i> </a>
-
-                </div
-                <div class="col-md-3">
-                </div>
-            </div>
-        </div>
-    </div>
-    <!-- End #about -->
-
-    <div id="experience" class="background-alt">
-        <h2 class="heading">Experience</h2>
-        <div id="experience-timeline">
-            <div data-date="April 2019 – Present">
-                <h3>GE Healthcare</h3>
-                <h4>CT Systems Scientist</h4>
-            </div>
-
-            <div data-date="September 2012 – March 2019">
-                <h3>Rensselaer Polytechnic Institute</h3>
-                <h4>Research Scientist</h4>
-                <p>
-                    Developed computer vision algorithms for identifying Lanthanide-based nanomaterials in an X-ray phonton-counting CT system. Both experimentation and simulation provided data for statistical methods such as Fisher's linear discriminant analysis and machine learning algorithms.
-		    <br>
-                    <br>
-                    Built an electrophysiological rig coupled to an X-ray source as a tool to measure single-cell radiation responses to bursts of radiation (1-120kev). Specific shielding and motor controls were also designed to generate the pulses relatively passively from the perspective of the cells until the time of the pulse.
-    		    <br>
-    		    <br>
-    		    Used optical character recognition (OCR), word ranking, and graph theory to read, organize, and group my PDF library for the systematic review of literature that I had compiled over the years of my thesis work.
-                </p>
-    	    </div>
-        </div>
-    </div>
-    <!-- End #experience -->
-
-    <div id="education">
-        <h2 class="heading">Education</h2>
-        <div class="education-block">
-            <h3>Rensselaer Polytechnic Institute</h3>
-    	    <span class="education-date">Sep 2012 - Mar 2019</span>
-            <h4>M.S. + Ph.D in Biomedical Engineering</h4>
-            <ul>
-                <li>
-                    Advisor: Ge Wang
-                </li>
-                <li>
-                    Research areas: Image processing; radiation physics and electrophysiology; and machine learning.
-                </li>
-            </ul>
-        </div>
-        <!-- End .education-block -->
-
-        <div class="education-block">
-            <h3>Vanderbilt University</h3>
-            <span class="education-date">Sept 2008 - May 2012</span>
-            <h4>B.Eng. in Biomedical Engineering</h4>
-            <ul>
-            </ul>
-        </div>
-    </div>
-        <!-- End .education-block -->
-    
-    
-
-    <div id="projects" class="background-alt">
-        <h2 class="heading">Projects</h2>
-        <div class="container">
-    		<div class="row">
-                <div class="project shadow-large">
-                    <div class="project-image">
-                        <img src="images/rpi.png" height="300px"/>
-                    </div>
-                    <!-- End .project-image -->
-                    <div class="project-info">
-                        <h3>PhD Thesis: System-Wide Advances in Photon-Counting CT: Corrections, Simulations, and Image Analysis</h3>
-                        <p>
-				This thesis provides solid results and physical insights for improving the current photon-counting imaging performance provided by this MARS system through (1) pre-reconstruction, spatial non-uniformity corrections, (2) hardware mechanisms to increase spatial resolution, and (3) post-reconstruction methods for analyzing image regions which contain varying levels of contrast materials. During this research, a full-scale system simulator was developed in MATLAB as the “ideal” photon-counting/system model, which is a significant portion of the thesis. Our major goal is to provide a base for future development of a seamless imaging pipeline, which is from acquisition and preprocessing to reconstruction and post-processing, analysis, as well as material decomposition in a unified deep learning framework.
-			</p>
-    			<a href="docs/matthew-getzin-thesis-2019.pdf">Read Thesis</a>
-                        
-                    </div>
-                    <!-- End .project-info -->
-                </div>
-                <!-- End .project -->
-
-
-            </div>
-        </div>
-    </div>
-    <!-- End #projects -->
-
-    <!-- <div id="skills" class="optional-section background-alt"> -->
-     
-      <div id="skills">
-        <h2 class="heading">Skills</h2>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top">
+        <img src="favicon.svg" alt="" width="22" height="22">
+        Matthew Getzin
+      </a>
+      <nav aria-label="Sections">
         <ul>
-            <li>Python</li>
-            <li>Jupyter/IPython</li>
-            <!-- <li>Pandas</li> -->
-            <li>SciPy</li>
-            <li>NumPy</li>
-            <li>Matplotlib</li>
-            <!-- <li>Scikit-learn</li> -->
-            <!-- <li>Keras</li> -->
-            <li>Tensorflow</li>
-            <!-- <li>Git</li> -->
-            <li>Bash</li>
-            <li>UNIX</li>
-            <!-- <li>SQL</li> -->
-            <!-- <li>CUDA</li> -->
-            <!-- <li>Postgres</li> -->
-            <!-- <li>SPSS</li> -->
-            <li>OpenCV</li>
-            <li>MATLAB</li>
-            <!-- <li>Tableau</li> -->
-            <li>C++</li>
-            <!-- <li>AWS EC2</li> -->
-            <!-- <li>AWS S3</li> -->
-            <!-- <li>AWS Beanstalk</li> -->
-            <!-- <li>AWS Redshift</li> -->
-            <!-- <li>ElasticSearch</li> -->
-            <!-- <li>Flask</li> -->
-            <!-- <li>Kibana</li> -->
-            <!-- <li>Docker</li> -->
-            <!-- <li>REST api</li> -->
-            <li>Linear/Logistic Regression</li>
-            <li>Clustering</li>
-            <li>Classification</li>
-            <li>NLP</li>
-            <li>Statistics</li>
-            <li>Probabilistic modeling</li>
-            <!-- <li>SVMs</li> -->
-            <!-- <li>Random Forests</li> -->
-            <li>PCA</li>
-            <li>LDA</li>
-            <li>Fourier Analysis</li>
-            <!-- <li>Optical imaging</li> -->
-            <li>Research design</li>
-            <!-- <li>Clinical studies</li> -->
-
+          <li><a href="#now">Now</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#fungi">Fungi</a></li>
+          <li><a href="#background">Background</a></li>
+          <li><a href="#contact">Contact</a></li>
         </ul>
+      </nav>
     </div>
-    <!-- End #skills -->
+  </header>
 
-    <div id="contact">
-        <h2>Get in Touch</h2>
-        <div id="contact-form">
-            <form method="POST" action="https://formspree.io/mushroom.matthew.phd@gmail.com">
-                <input type="hidden" name="_subject" value="Contact request from personal website" />
-                <input type="email" name="_replyto" placeholder="Your email" required>
-                <textarea name="message" placeholder="Your message" required></textarea>
-                <button type="submit">Send</button>
-            </form>
+  <main id="main">
+
+    <!-- ============ Intro ============ -->
+    <section class="hero" id="top">
+      <div class="wrap hero-inner">
+        <div class="hero-text">
+          <p class="eyebrow">Scientist · Engineer · Mushroom hunter</p>
+          <h1>Hi, I’m Matthew.</h1>
+          <p class="lede">
+            I’m a scientist and engineer who builds tools for making sense of messy data, in
+            fields from medical imaging to mycology. I spent more than a decade on X-ray CT, from
+            my Ph.D. through GE HealthCare, and lately I’ve been building with AI. Outside of work
+            I’m an avid, if amateur, forager and fungi photographer.
+          </p>
+          <div class="actions">
+            <a class="btn btn-primary" href="#contact">Say hello</a>
+            <a class="btn" href="#now">What I’m up to</a>
+          </div>
         </div>
-        <!-- End #contact-form -->
+        <div class="hero-figure">
+          <div class="spore" aria-hidden="true"></div>
+          <img class="portrait"
+               src="images/portrait.jpg"
+               srcset="images/portrait-300.jpg 300w, images/portrait.jpg 600w"
+               sizes="(min-width: 821px) 210px, 130px"
+               width="600" height="600"
+               alt="Matthew Getzin in a navy suit and felt hat">
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Now ============
+         What you're doing these days. Edit the list whenever things change,
+         and update the date underneath the heading. -->
+    <section class="section" id="now">
+      <div class="wrap now-grid">
+        <div>
+          <h2>Now</h2>
+          <p class="when">Updated November 2026</p>
+        </div>
+        <ul class="now-list">
+          <li>
+            <span class="now-label">Looking</span>
+            <p>For my next role in imaging, computer vision or applied AI. If you’re working on something interesting, <a href="#contact">say hello</a>.</p>
+          </li>
+          <li>
+            <span class="now-label">Building</span>
+            <p><strong>myco.ai</strong>, a platform that scores how suitable a place is for fungi, from citizen-science sightings, weather and environmental data.</p>
+          </li>
+          <li>
+            <span class="now-label">Testing</span>
+            <p>How well image classifiers can tell mushroom species apart, on a fixed 25-species benchmark so that model comparisons stay honest.</p>
+          </li>
+          <li>
+            <span class="now-label">Foraging</span>
+            <p>And photographing whatever turns up. The best of it lands on <a href="https://www.instagram.com/mushroom_matthew/">Instagram</a>.</p>
+          </li>
+          <li>
+            <span class="now-label">Rebuilding</span>
+            <p>This website, after a long nap since 2019.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ Projects ============ -->
+    <section class="section" id="projects">
+      <div class="wrap">
+        <h2>Projects</h2>
+
+        <article class="project-feature">
+          <div class="project-body">
+            <p class="eyebrow">Founder · 2025 – present</p>
+            <h3>myco.ai</h3>
+            <p>
+              A geospatial platform that turns citizen-science observations, weather and
+              environmental data into place-specific fungal suitability scores. It’s where my two
+              worlds meet: the care about noisy measurements and validation that went into CT,
+              pointed at the forest floor.
+            </p>
+            <ul class="chips" aria-label="Built with">
+              <li>Python</li><li>FastAPI</li><li>PostGIS</li><li>Temporal</li><li>Docker</li>
+            </ul>
+            <!-- Add a link once it's public:
+            <a class="btn" href="https://YOUR-MYCO-AI-URL/">Visit myco.ai</a>
+            -->
+          </div>
+          <div class="project-map" aria-hidden="true">
+            <span class="dot" style="left: 22%; top: 34%"></span>
+            <span class="dot" style="left: 41%; top: 62%"></span>
+            <span class="dot" style="left: 58%; top: 28%"></span>
+            <span class="dot" style="left: 71%; top: 55%"></span>
+            <span class="dot" style="left: 33%; top: 80%"></span>
+            <span class="dot" style="left: 84%; top: 22%"></span>
+          </div>
+        </article>
+
+        <div class="project-grid">
+          <article class="card">
+            <p class="eyebrow">GE HealthCare · 2019 – 2024</p>
+            <h3>Cleaner images from photon-counting CT</h3>
+            <p>
+              Two core image-quality algorithms for the Photonova Spectra scanner, which went on
+              to receive FDA and CE clearances. The key was treating unreliable detector pixels as
+              a probabilistic state-estimation problem, using their neighbours to catch unstable
+              signals before they become ring and streak artifacts.
+            </p>
+          </article>
+          <article class="card">
+            <p class="eyebrow">Learned Hand AI · 2024 – 2025</p>
+            <h3>Legal AI that checks its sources</h3>
+            <p>
+              Pipelines that read documents page by page, retrieve the relevant passages, and then
+              use an LLM as a judge of whether the citations really support the answer, regenerating
+              anything that fails the check.
+            </p>
+          </article>
+          <article class="card">
+            <p class="eyebrow">Rensselaer · 2013 – 2019</p>
+            <h3>Can cells sense X-rays?</h3>
+            <p>
+              Several years in the nearly non-existent field of radiation electrophysiology: a rig
+              that hits single cells with pulsed X-rays (1–120 keV) while recording their electrical
+              response, in search of the protein mechanism behind it.
+            </p>
+          </article>
+          <article class="card">
+            <p class="eyebrow">Ph.D. thesis · 2019</p>
+            <h3>Photon-counting CT, end to end</h3>
+            <p>
+              Corrections, simulations and image analysis for the MARS spectral CT system,
+              including a full photon-counting system simulator written in MATLAB.
+            </p>
+            <a class="card-link" href="docs/matthew-getzin-thesis-2019.pdf">Read the thesis <span class="muted">(PDF, 61&nbsp;MB)</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Fungi ============ -->
+    <section class="band" id="fungi">
+      <div class="spore-bg" aria-hidden="true"></div>
+      <div class="wrap">
+        <div class="band-inner">
+          <h2>Outside the lab</h2>
+          <p>
+            I spend a lot of my free time foraging and photographing fungi. It’s the same habit
+            as the day job, really: patient looking, careful identification, and a lot of
+            pictures of things most people walk past.
+          </p>
+          <p>Most of my photos end up on Instagram.</p>
+          <a class="btn" href="https://www.instagram.com/mushroom_matthew/">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></g><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor"/></svg>
+            @mushroom_matthew
+          </a>
+        </div>
+
+        <!-- Photo gallery: put photos in images/fungi/ and copy one <figure> per photo.
+        <div class="gallery">
+          <figure>
+            <img src="images/fungi/example.jpg" alt="Describe the photo" loading="lazy" width="800" height="1000">
+            <figcaption><em>Species name</em></figcaption>
+          </figure>
+        </div>
+        -->
+      </div>
+    </section>
+
+    <!-- ============ Background ============ -->
+    <section class="section" id="background">
+      <div class="wrap">
+        <h2>Background</h2>
+        <div class="bg-grid">
+          <div>
+            <h3 class="subhead">Work</h3>
+            <ul class="cv">
+              <li><span class="when">2025 – now</span><p><strong>Founder &amp; Principal Engineer</strong> <span class="muted">myco.ai</span></p></li>
+              <li><span class="when">2024 – 2025</span><p><strong>AI Engineer</strong> <span class="muted">Learned Hand AI</span></p></li>
+              <li><span class="when">2022 – 2024</span><p><strong>Lead Scientist &amp; Global Image Quality Integrator</strong> <span class="muted">GE HealthCare</span></p></li>
+              <li><span class="when">2019 – 2022</span><p><strong>CT Systems Scientist &amp; Scrum Master</strong> <span class="muted">GE HealthCare</span></p></li>
+              <li><span class="when">2013 – 2019</span><p><strong>Graduate Researcher</strong> <span class="muted">Rensselaer Polytechnic Institute</span></p></li>
+              <li><span class="when">2014, 2015</span><p><strong>Analytic Consultant (summers)</strong> <span class="muted">Albert Einstein College of Medicine</span></p></li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="subhead">Education</h3>
+            <ul class="cv">
+              <li><span class="when">2019</span><p><strong>Ph.D., Biomedical Engineering</strong> <span class="muted">Rensselaer Polytechnic Institute, advised by Ge Wang</span></p></li>
+              <li><span class="when">2015</span><p><strong>M.S., Biomedical Engineering</strong> <span class="muted">Rensselaer Polytechnic Institute</span></p></li>
+              <li><span class="when">2012</span><p><strong>B.E., Biomedical Engineering</strong> <span class="muted">Vanderbilt University</span></p></li>
+            </ul>
+          </div>
+        </div>
+
+        <details class="pubs-details">
+          <summary>Selected publications &amp; patents <span class="muted">(7)</span></summary>
+          <ol class="pubs">
+            <li>
+              <span class="year">2021</span>
+              <div>
+                <p class="pub-title">Methods and systems for improved spectral fidelity for material decomposition</p>
+                <p class="pub-meta"><strong>Getzin M</strong>, et al. US patent application, publication no. 2021/0212656.</p>
+                <p class="pub-links"><a href="https://patents.google.com/patent/US20210212656A1">Google Patents</a></p>
+              </div>
+            </li>
+            <li>
+              <span class="year">2019</span>
+              <div>
+                <p class="pub-title">Nanophosphor-based contrast agents for spectral X-ray imaging</p>
+                <p class="pub-meta">Smith K, <strong>Getzin M</strong>, Garfield JJ, Suvarnapathaki S, Camci-Unal G, Wang G, Gkikas M. <em>Nanomaterials</em> 9(8):1092.</p>
+                <p class="pub-links"><a href="https://doi.org/10.3390/nano9081092">doi:10.3390/nano9081092</a></p>
+              </div>
+            </li>
+            <li>
+              <span class="year">2018</span>
+              <div>
+                <p class="pub-title">Increased separability of K-edge nanoparticles by photon-counting detectors for spectral micro-CT</p>
+                <p class="pub-meta"><strong>Getzin M</strong>, Garfield JJ, Rundle DS, Kruger U, Gkikas M, Wang G. <em>Journal of X-Ray Science and Technology</em> 26(5):707–726.</p>
+              </div>
+            </li>
+            <li>
+              <span class="year">2017</span>
+              <div>
+                <p class="pub-title">Re-visiting X-ray electroretinography</p>
+                <p class="pub-meta"><strong>Getzin M</strong>, Berry R, O’Brisky A, Li G, Kang J, et al. <em>JSM Biomedical Imaging Data Papers</em> 4(1):1009.</p>
+              </div>
+            </li>
+            <li>
+              <span class="year">2016</span>
+              <div>
+                <p class="pub-title">Exploring the modulation of magnetic resonance relaxation parameters through the use of high energy electromagnetic radiation and semiconducting nanoparticles</p>
+                <p class="pub-meta"><strong>Getzin M</strong>, Gjesteby L, Chuang YJ, McCallum SA, Cong W, et al. <em>JSM Biomedical Imaging Data Papers</em> 3(1):1005.</p>
+              </div>
+            </li>
+            <li>
+              <span class="year">2016</span>
+              <div>
+                <p class="pub-title">X-optogenetics / U-optogenetics</p>
+                <p class="pub-meta"><strong>Getzin M</strong>, Berry R, Gjesteby L, Wang G. US patent application, publication no. 2016/0166852.</p>
+                <p class="pub-links"><a href="https://patents.google.com/patent/US20160166852A1">Google Patents</a></p>
+              </div>
+            </li>
+            <li>
+              <span class="year">2014</span>
+              <div>
+                <p class="pub-title">A pilot study on coupling CT and MRI through use of semiconductor nanoparticles</p>
+                <p class="pub-meta"><strong>Getzin M</strong>, Gjesteby L, Chuang YJ, McCallum S, Cong W, et al. <em>arXiv preprint</em>.</p>
+                <p class="pub-links"><a href="https://arxiv.org/abs/1412.7554">arXiv:1412.7554</a></p>
+              </div>
+            </li>
+          </ol>
+        </details>
+
+        <p class="more"><a href="https://www.linkedin.com/in/matthew-getzin/">More detail on LinkedIn →</a></p>
+      </div>
+    </section>
+
+    <!-- ============ Contact ============ -->
+    <section class="section contact" id="contact">
+      <div class="wrap">
+        <h2>Say hello</h2>
+        <p class="muted">Email is the best way to reach me, whether it’s about imaging, AI, or fungi.</p>
+        <a class="email" href="mailto:mushroom.matthew.phd@gmail.com">mushroom.matthew.phd@gmail.com</a>
+        <ul class="social">
+          <li>
+            <a href="https://github.com/mushroom-matthew">
+              <svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
+              GitHub
+            </a>
+          </li>
+          <li>
+            <a href="https://www.linkedin.com/in/matthew-getzin/">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5.4 3.75a2.15 2.15 0 1 1-4.3 0 2.15 2.15 0 0 1 4.3 0zM1.3 8h3.9v12.6H1.3V8zm6.4 0h3.75v1.72h.05c.52-.99 1.8-2.03 3.71-2.03 3.96 0 4.7 2.61 4.7 6v6.91h-3.9v-6.13c0-1.46-.03-3.34-2.04-3.34-2.04 0-2.35 1.59-2.35 3.24v6.23H7.7V8z"/></svg>
+              LinkedIn
+            </a>
+          </li>
+          <li>
+            <a href="https://www.instagram.com/mushroom_matthew/">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></g><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor"/></svg>
+              Instagram
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>© <span id="year">2026</span> Matthew Getzin</p>
+      <p><a href="#top">Back to top ↑</a></p>
     </div>
-    <!-- End #contact -->
+  </footer>
 
-    <footer>
-        <div class="container">
-            <div class="row">
-                <div class="col-sm-5 copyright">
-                    <p>
-                        Copyright &copy; 2019 Matthew Getzin
-                    </p>
-                </div>
-                <div class="col-sm-2 top">
-                    <span id="to-top">
-                        <i class="fa fa-chevron-up" aria-hidden="true"></i>
-                    </span>
-                </div>
-                <div class="col-sm-5 social">
-                    <ul>
-                        <li>
-                            <a href="https://github.com/mushroom-matthew" target="_blank"><i class="fa fa-github" aria-hidden="true"></i></a>
-                        </li>
-                        <li>
-                            <a href="https://www.linkedin.com/in/matthew-getzin/" target="_blank"><i class="fa fa-linkedin" aria-hidden="true"></i></a>
-                        </li>                        
-			<li>
-			  <a href="https://www.instagram.com/mushroom_matthew/" target="_blank"><i class="fa fa-instagram" aria-hidden="true"></i></a>			  
-                        </li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </footer>
-    <!-- End footer -->
-
-    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script>
-    <script src="js/scripts.min.js"></script>
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
 </body>
-
 </html>
