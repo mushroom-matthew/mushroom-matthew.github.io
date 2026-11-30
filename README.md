@@ -12,7 +12,7 @@ It is plain HTML and CSS: no framework, no build step, no dependencies to update
 | All page content            | `index.html`, one commented block per section                       |
 | The "Now" list              | `index.html`, Now section; bump the "Updated" date when you edit it |
 | Fungi photo gallery         | put photos in `images/fungi/`, then un-comment the gallery block in the Fungi section and copy one `<figure>` per photo |
-| myco.ai link                | un-comment the "Visit myco.ai" button in the Projects section       |
+| myco.ai link                | the "Visit myco.ai" button in the Projects section and the link in Now |
 | Colours, fonts, layout      | `css/styles.css`; colours are the variables at the top             |
 | Thesis PDF                  | `docs/`                                                            |
 | Not-found page              | `404.html`                                                         |
