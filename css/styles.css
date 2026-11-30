@@ -549,6 +549,24 @@ h1 {
   margin-top: 2rem;
 }
 
+/* Inline links on the dark band: the rust accent is too dark to read here. */
+.band a:not(.btn) {
+  color: var(--forest-ink);
+}
+
+.podcast {
+  margin-top: clamp(2.5rem, 5vw, 3.5rem);
+}
+
+.podcast iframe {
+  display: block;
+  width: 100%;
+  height: 152px;
+  margin-top: 1rem;
+  border: 0;
+  border-radius: 12px;
+}
+
 .band .btn {
   background: transparent;
   border-color: rgb(255 255 255 / 0.35);
